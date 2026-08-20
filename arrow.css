@@ -1,0 +1,56 @@
+body{
+    background:red;
+}
+
+.container{
+    width:500px;
+    height:400px;
+    background:black;
+    margin:auto;
+    position:relative;
+    overflow:hidden;
+    border:3px solid white;
+}
+
+.player{
+    position:absolute;
+    left:40px;
+    top:180px;
+    width:50px;
+    height:50px;
+    background:white;
+    text-align:center;
+    line-height:50px;
+    font-size:30px;
+}
+
+.arrow{
+    position:absolute;
+    left:450px;
+    top:150px;
+    font-size:40px;
+}
+
+.gameOver{
+    position:absolute;
+    top:45%;
+    left:25%;
+    color:red;
+    font-size:40px;
+    font-weight:bold;
+    display:none;
+}
+
+.class1{
+    color:white;
+}
+
+.btn{
+    padding:10px 20px;
+    font-size:18px;
+    background:limegreen;
+    color:white;
+    border:none;
+    cursor:pointer;
+    margin:10px;
+}
